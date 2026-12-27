@@ -1,3 +1,11 @@
+# SINS 停止开发！
+
+本来想做一把赛博瑞士军刀。我把需求发给 Codex 和 Claude Code 这些 AI Agent，想让它们帮我写个工具，结果它们直接把活儿干完了。
+
+## 所以，这个仓库废了！
+
+---
+
 # SINS
 SINS-Schweizer Messer is not Schweizer Messer 赛博瑞士军刀
 
